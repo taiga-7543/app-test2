@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "/Users/oyutaiga/.gradle/daemon/8.2/com.example.brightnesscamera.app-mergeDebugResources-50:/layout/activity_main.xml",
+        "source": "/Users/oyutaiga/.gradle/daemon/8.2/com.example.brightnesscamera.app-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.brightnesscamera.app-mergeDebugResources-50:/layout/activity_main.xml",
+        "source": "com.example.brightnesscamera.app-main-53:/layout/activity_main.xml"
+    }
+]

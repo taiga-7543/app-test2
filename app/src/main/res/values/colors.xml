@@ -10,4 +10,5 @@
     <color name="camera_button">#FFFFFFFF</color>
     <color name="camera_button_pressed">#FFCCCCCC</color>
     <color name="semi_transparent_black">#80000000</color>
+    <color name="ic_launcher_background">#FFFF8C00</color>
 </resources>

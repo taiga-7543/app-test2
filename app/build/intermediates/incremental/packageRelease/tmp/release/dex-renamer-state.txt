@@ -1,0 +1,4 @@
+#Thu Oct 16 21:11:47 JST 2025
+base.0=/Users/oyutaiga/work/test/app-test2/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

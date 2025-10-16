@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">明るさ調整カメラ</string>
+    <string name="app_name">明るさ自動カメラ</string>
     <string name="camera_permission_required">カメラの権限が必要です</string>
     <string name="camera_permission_denied">カメラの権限が拒否されました</string>
     <string name="capture">撮影</string>
