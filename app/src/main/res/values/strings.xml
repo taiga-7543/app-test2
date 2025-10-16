@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">明るさ調整カメラ</string>
+    <string name="camera_permission_required">カメラの権限が必要です</string>
+    <string name="camera_permission_denied">カメラの権限が拒否されました</string>
+    <string name="capture">撮影</string>
+    <string name="retake">再撮影</string>
+    <string name="save">保存</string>
+    <string name="brightness_adjustment">明るさ調整</string>
+    <string name="image_saved">画像が保存されました</string>
+    <string name="error_saving_image">画像の保存に失敗しました</string>
+    <string name="permissions_denied">必要な権限が拒否されました</string>
+    <string name="storage_permission_required">画像を保存するにはストレージの権限が必要です</string>
+</resources>
